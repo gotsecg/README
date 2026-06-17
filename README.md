@@ -29,7 +29,7 @@ Cybersecurity professional focused on Application Security, Offensive Security, 
 - Security Labs
 - CVE Analysis
 - AppSec Notes
-- Cloud Security Studies
+- Cloud Security Notes
 
 ## Connect With Me
 
